@@ -1,5 +1,3 @@
-from re import M
-
 from fastapi import HTTPException, status
 
 

@@ -1,10 +1,10 @@
 from uuid import UUID, uuid4
 
-from errors import TaskNotFoundError, TooMuchTasksError
-from models.creation_task import TaskCreation
-from models.task import Task
-from models.tasks_response import TasksResponse
-from models.update_task import TaskUpdate
+from app.errors import TaskNotFoundError, TooMuchTasksError
+from app.models.creation_task import TaskCreation
+from app.models.task import Task
+from app.models.tasks_response import TasksResponse
+from app.models.update_task import TaskUpdate
 
 
 tasks: dict[UUID, Task] = {}
@@ -44,4 +44,5 @@ def update_task(id: UUID, cmd: TaskUpdate) -> Task:
 
 
 def delete_task(id: UUID) -> Task:
+    read_task_by_id(id)
     return tasks.pop(id)

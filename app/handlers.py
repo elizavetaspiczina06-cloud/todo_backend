@@ -1,14 +1,11 @@
 from uuid import UUID
 
-from models.creation_task import TaskCreation
-from models.task import Task
-
-
 from fastapi import status, APIRouter
 
-import logic
-from models.tasks_response import TasksResponse
-from models.update_task import TaskUpdate
+from app.models.creation_task import TaskCreation
+from app.models.task import Task
+from app.models.tasks_response import TasksResponse
+from app import logic
 
 
 tasks_router = APIRouter(

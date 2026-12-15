@@ -1,6 +1,6 @@
 from pydantic import BaseModel
 
-from models.task import Task
+from app.models.task import Task
 
 
 class TasksResponse(BaseModel):

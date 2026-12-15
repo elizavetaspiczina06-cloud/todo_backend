@@ -4,7 +4,7 @@ import sys
 from fastapi import FastAPI
 from uvicorn import run
 
-from handlers import tasks_router
+from app.handlers import tasks_router
 
 
 def create_main_app():
